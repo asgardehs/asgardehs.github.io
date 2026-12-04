@@ -1,34 +1,7 @@
-- title: Odin
+- title: Pyroxene
   status: dev
   pages:
-    - { title: Overview,       url: /docs/odin/ }
-    - { title: Architecture,   url: /docs/odin/architecture/ }
-    - { title: Database,       url: /docs/odin/database/ }
-    - { title: Integration,    url: /docs/odin/integration/ }
-    - { title: Schema builder, url: /docs/odin/schema-builder/ }
-
-- title: Heimdall
-  status: active
-  pages:
-    - { title: Overview,       url: /docs/heimdall/ }
-    - { title: Quick start,    url: /docs/heimdall/quickstart/ }
-    - { title: Go API,         url: /docs/heimdall/api/ }
-    - { title: CLI,            url: /docs/heimdall/cli/ }
-    - { title: Keys,           url: /docs/heimdall/keys/ }
-
-- title: Ratatoskr
-  status: active
-  pages:
-    - { title: Overview,              url: /docs/ratatoskr/ }
-    - { title: Quick start,           url: /docs/ratatoskr/quickstart/ }
-    - { title: Embedding libraries,   url: /docs/ratatoskr/embedding/ }
-    - { title: Releases & platforms,  url: /docs/ratatoskr/releases/ }
-
-- title: Muninn
-  status: active
-  pages:
-    - { title: Overview,    url: /docs/muninn/ }
-    - { title: Quick start, url: /docs/muninn/quickstart/ }
+    - { title: Overview, url: /docs/pyroxene/ }
 
 - title: Design system
   status: active

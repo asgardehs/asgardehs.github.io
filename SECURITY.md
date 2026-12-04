@@ -5,10 +5,8 @@ description: How to report security vulnerabilities in Asgard EHS projects.
 permalink: /security/
 ---
 
-This policy applies to every public Asgard EHS repository:
-[Odin](https://github.com/asgardehs/odin),
-[Heimdall](https://github.com/asgardehs/heimdall), and
-[Ratatoskr](https://github.com/asgardehs/ratatoskr).
+This policy applies to every public repository in the
+[asgardehs GitHub organization](https://github.com/asgardehs).
 
 ## Reporting a Vulnerability
 
@@ -19,18 +17,23 @@ security reports — issues are world-readable from the moment they're filed.
 For sensitive findings, encrypt your message with the project's PGP key.
 The fingerprint is:
 
-```
-B38E E5D8 26C3 2451 79EC  1191 A91B 7835 538F 03C3
+```text
+90BE 008F 0C14 2BCA D74D  11AF 5657 F997 96F6 9674
 ```
 
 Import it from a public keyserver:
 
 ```bash
-gpg --recv-keys A91B7835538F03C3
+gpg --recv-keys 5657F99796F69674
 ```
 
 The full ASCII-armored public key is published at the [bottom of this
-page](#public-key) and on the [developer page](/developer/#verifying-commits).
+page](#public-key).
+
+> **The project key has been rotated.** The previous key (fingerprint
+> `B38E E5D8 26C3 2451 79EC  1191 A91B 7835 538F 03C3`) is revoked. Do not
+> encrypt reports to it. If you have it in your keyring, import the
+> current key above.
 
 ### What to Include
 
@@ -93,24 +96,40 @@ Asgard EHS repositories. It does not cover:
 
 ## Public Key
 
-```
+Fingerprint `90BE 008F 0C14 2BCA D74D  11AF 5657 F997 96F6 9674`:
+
+```text
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
-mDMEaerH/BYJKwYBBAHaRw8BAQdAH1lC3Y8WwpqfKsdRt1h2e0r+91pG2Jc2jYfr
-b5kUsZe0IEFkYW0gSi4gQmljayA8YWRhbS5iaWNrODZAcG0ubWU+iJYEExYKAD4W
-IQSzjuXYJsMkUXnsEZGpG3g1U48DwwUCaerH/AIbAwUJCWYBgAULCQgHAgYVCgkI
-CwIEFgIDAQIeAQIXgAAKCRCpG3g1U48DwxsSAQCpvHf2zsAYnQ8h5MxZPRdbV7xr
-/6DcU6wQUCSvsqJLFAD+KhtfR8Vm/IUvCTVRNHWQ53kVgwQbavOSMXlM5+W9XgG4
-OARp6sf8EgorBgEEAZdVAQUBAQdAxd1SqGGETXiR1LqqXQTaI8Rhz44iFSE9dHWB
-E8rZf3cDAQgHiH4EGBYKACYWIQSzjuXYJsMkUXnsEZGpG3g1U48DwwUCaerH/AIb
-DAUJCWYBgAAKCRCpG3g1U48Dw5lrAPwJTvohqhrOZWxWmwg5lUUIabgfk6TRl1f1
-uw7MpAxXlQD/XuZFKLXG49RUYCvi6/Ochd5GLIEpzDVR+yU6MFD0wAI=
-=V3xL
+mDMEap8ELRYJKwYBBAHaRw8BAQdAF/EUvybkuUcN12xzYv7AgrKDn72JiI0znVOi
+SD5rbR60HUFkYW0gQmljayA8YWRhbS5iaWNrODZAcG0ubWU+iLQEExYKAF0WIQSQ
+vgCPDBQrytdNEa9WV/mXlvaWdAUCap8ELRsUgAAAAAAEAA5tYW51MiwyLjUrMS4x
+MiwyLDECGwMFCQll3NMFCwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AACgkQVlf5
+l5b2lnTZygD48xUyAFhS1QqRykXWasHOX29wDI43ZkakzR2X+O7caQEA2/A5QmWr
+ngxOQ461A+VXwNHX4KAUaMLvOkjS+PB1tg20H0FkYW0gQmljayA8YXNnYXJkZWhz
+QHByb3Rvbi5tZT6ItQQTFgoAXRYhBJC+AI8MFCvK100Rr1ZX+ZeW9pZ0BQJrEtcH
+GxSAAAAAAAQADm1hbnUyLDIuNSsxLjEyLDIsMQIbAwUJCWXc0wULCQgHAgIiAgYV
+CgkICwIEFgIDAQIeBwIXgAAKCRBWV/mXlvaWdGxwAP93CUqdSTie55GjCP+UrV3b
+IxdW7Negb7AHzU0X/eHJVAD+KHiT/LF4bQ5ybFGOf68drjDzdI/aKtA/J4zZM+bU
+ywq4OARqnwQtEgorBgEEAZdVAQUBAQdAN0IeQPKupEd70caMRs+6bU5whFlNOMCp
+XeesVwafImgDAQgHiJoEGBYKAEIWIQSQvgCPDBQrytdNEa9WV/mXlvaWdAUCap8E
+LRsUgAAAAAAEAA5tYW51MiwyLjUrMS4xMiwyLDECGwwFCQll3NMACgkQVlf5l5b2
+lnTcVAD+IftmoleqKlwHxrFq2zWZG/8HRg5GunEcKfm0cMaxGYAA/0aecd0GN2PC
+51DlQvjM5y2rCbztHYaIpWsYNnGHD3kO
+=HlXn
 -----END PGP PUBLIC KEY BLOCK-----
+```
+
+### Revoked key
+
+The previous project key is revoked and must not be used:
+
+```text
+B38E E5D8 26C3 2451 79EC  1191 A91B 7835 538F 03C3
 ```
 
 ---
 
-**Version 0.1.0.** Tracked semantically: major bumps for contact-info or
+**Version 1.0.0.** Tracked semantically: major bumps for contact-info or
 process changes that break expectations; minor for additions; patch for
 typos. Material changes recorded in the [project changelog](/changelog/).

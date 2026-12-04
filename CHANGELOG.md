@@ -9,6 +9,61 @@ Notable changes to the Asgard EHS project and documentation site. Format
 loosely follows [Keep a Changelog](https://keepachangelog.com/); dates are
 ISO-8601.
 
+## 2026-12-04 — Pyroxene announced; new logo
+
+Announced [Pyroxene](/docs/pyroxene/), a notes app that keeps notes next
+to the work they describe, tracked with Git and typeset into finished
+documents with Typst. It's a companion project: built by the same
+developer and sharing the Nótt & Dagr palettes, but not limited to EHS.
+It is not released yet; it will be published under GPL-3.0 in the
+asgardehs GitHub organization. The home page and documentation hub now
+feature it, and an overview page covers what works today and what's
+planned.
+
+Because Pyroxene is written in Rust, the site now describes Asgard tools
+as single-binary Go and Rust applications rather than Go only.
+
+Replaced the site logo with the new shield-and-world-tree mark, in
+dark-text and off-white versions that follow the light and dark themes,
+and added favicons. The brand guidelines' logo section was updated to
+match.
+
+## 2026-12-04 — Tools retired from the site for a rewrite
+
+Odin, Heimdall, Ratatoskr, and Muninn have been removed from the site.
+Feedback from test groups showed the tools need to change in ways that
+are better served by a rewrite than by incremental fixes, so their
+documentation, landing-page entries, and footer links are gone rather
+than left describing software that will not ship in that form. A new
+tool is coming shortly, and the rewritten tools will return to the site
+as they're ready.
+
+**Still here:**
+
+- The [EHS Ontology](/ehs-ontology/), now featured on the home page.
+- The Nótt & Dagr theme and brand guidelines. Product-specific examples in
+  both were replaced with generic ones.
+
+The [security policy](/security/) now covers every public repository in
+the asgardehs GitHub organization instead of naming individual projects.
+Earlier changelog entries are left as written.
+
+## 2026-12-04 — Project key rotated; developer page rewritten
+
+Rotated the project's PGP key. The new key's fingerprint is
+`90BE 008F 0C14 2BCA D74D  11AF 5657 F997 96F6 9674`. The previous key
+(`B38E E5D8 26C3 2451 79EC  1191 A91B 7835 538F 03C3`) is revoked; its
+armored block was removed from the site so it can't be imported by
+mistake, and only its fingerprint remains, marked as revoked. The
+[security policy](/security/) moves to version 1.0.0 because reports
+must now be encrypted to the new key.
+
+Rewrote the [developer page](/developer/) in the first person around the
+maintainer's path from maintenance apprentice to reliability engineer,
+and dropped its duplicate commit-signing section in favor of the
+security policy. The home page, About page, and brand guidelines were
+updated to match.
+
 ## 2026-04-29 — Security policy published
 
 Published the project's [security policy](/security/) (version 0.1.0).

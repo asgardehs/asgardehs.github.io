@@ -10,8 +10,8 @@ _See [Attribution](#attribution) for credits._
 ## Overview
 
 Nótt and Dagr are paired dark/light color themes designed for code editors,
-terminal emulators, and the Asgard EHS desktop application (Odin), with
-matching tokens used by Heimdall's CLI. They share a common role architecture
+terminal emulators, and Asgard EHS applications, with matching tokens for
+command-line output. They share a common role architecture
 so that switching modes preserves semantic meaning — a keyword is the same
 _kind_ of thing in both themes, even when the specific color shifts for the
 surface.
@@ -367,8 +367,7 @@ derived from Dracula's palette.
 
 ---
 
-_Part of the Asgard EHS ecosystem. Maintained alongside Odin, Heimdall, and
-Ratatoskr._
+_Part of the Asgard EHS ecosystem._
 
 <script>
   (function () {

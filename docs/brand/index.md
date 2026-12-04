@@ -23,34 +23,28 @@ and safety professionals. The full name "Asgard EHS" is the canonical
 reference. "Asgard" is acceptable as a short form after the full name has been
 established earlier in the same document, conversation, or webpage.
 
-The tools in the ecosystem are:
-
-| Tool           | Role                                              | Status          |
-| -------------- | ------------------------------------------------- | --------------- |
-| **Heimdall**   | Shared configuration library                      | Active          |
-| **Ratatoskr**  | Embedded Python distribution for Go applications  | Active          |
-| **Odin**       | Desktop compliance management for manufacturing   | In development  |
+The tools in the ecosystem are being rewritten based on feedback from test
+groups. This section will list them again as they ship.
 
 Each tool is a proper noun and is always capitalized when referring to the
-product. The lowercase form (`heimdall`, `odin`, etc.) is used only when
-referring to the binary or the command. "I ran `heimdall config`" is correct;
-"odin is a compliance tool" is not.
+product. The lowercase form is used only when referring to the binary or the
+command. "I ran `toolname config`" is correct; "toolname is a compliance
+tool" is not.
 
 ### Naming Rules for Future Tools
 
 Every tool in Asgard EHS takes its name from Norse mythology, and the name
-must match the function. Muninn is the raven of memory, and the tool is a
-memory system. Heimdall is the watchman of the gods, and the tool guards
-shared state. This is not decoration — it is a constraint on the system.
+must match the function. A tool named for the raven of memory should be a
+memory system; a tool named for the watchman of the gods should guard shared
+state. This is not decoration — it is a constraint on the system.
 
 When adding a new tool to the ecosystem:
 
 1. Identify the tool's primary function before naming it.
 2. Find a Norse figure, object, or concept whose traditional role maps to
    that function.
-3. Prefer less-famous names (Muninn, Heimdall) over the most famous ones
-   (Thor, Loki). A strong function match can justify a famous name; weak
-   matches cannot.
+3. Prefer less-famous names over the most famous ones (Thor, Loki). A
+   strong function match can justify a famous name; weak matches cannot.
 4. If no Norse name fits, the tool probably doesn't belong in the ecosystem.
 
 Bifrost, the rainbow bridge connecting Asgard to Midgard, is reserved for a
@@ -60,21 +54,33 @@ matched to function rather than chosen for flavor.
 
 ### Thematic Groupings
 
-**Ratatoskr** is the ecosystem's current messenger figure. In the mythology,
-the squirrel of Yggdrasil runs the length of the world tree, carrying
-messages between the eagle at the crown and the dragon Níðhöggr at the
-roots. The library carries calls and replies between a Go process and the
-embedded Python interpreter — the same role, expressed in software. This
-match between a figure's traditional role and a tool's function is the kind
-of fit future names should aim for. If a future tool is primarily about
-carrying, shuttling, or relaying — logs, events, inter-process messages —
-a messenger creature is the right family of names to draw from.
+Names that share a traditional role form a family. In the mythology, the
+squirrel of Yggdrasil runs the length of the world tree, carrying messages
+between the eagle at the crown and the dragon Níðhöggr at the roots. If a
+tool is primarily about carrying, shuttling, or relaying — logs, events,
+inter-process messages — a messenger creature is the right family of names
+to draw from. The match between a figure's traditional role and a tool's
+function is the kind of fit every name should aim for.
 
 ## Logo and Wordmark
 
-The Asgard EHS mark is a single logo file located at
-`assets/img/asgard-ehs-logo.png`. It is used in the site header, the 404
-page, and anywhere the project represents itself.
+The Asgard EHS mark is a shield containing a white world tree, split into a
+blue sky and a green field, followed by the "ASGARD EHS" wordmark and the
+"Environment, Health, Safety" tagline. It comes in two text colors, one per
+theme:
+
+| File | Text color | Use on |
+| ---- | ---------- | ------ |
+| `assets/img/asgard-logo-light.png` | Dark | Dagr (light) backgrounds |
+| `assets/img/asgard-logo-dark.png` | Off-white | Nótt (dark) backgrounds |
+| `assets/img/asgard-icon-512.png` | Shield only | Icons, avatars, social previews |
+
+The site header and the 404 page switch between the two wordmarks with the
+active theme. Never use the dark-text version on a dark background or the
+off-white version on a light one; the "ASGARD" text disappears.
+
+Favicons (`favicon.ico`, `assets/img/favicon-32.png`, and
+`assets/img/apple-touch-icon.png`) use the shield on its own.
 
 ### Clear Space
 
@@ -130,8 +136,8 @@ tools. The entire ecosystem shares a single accent color: **Cyan**.
 Cyan is the color of section eyebrows, link hover states, active sidebar
 items, hero call-to-action emphasis, and any marketing or release material
 that needs a single brand color. Individual tools do not own their own
-colors. A Muninn release note and an Odin release note use the same palette;
-only the logo and name distinguish them.
+colors. Release notes for two different tools use the same palette; only
+the logo and name distinguish them.
 
 ### Functional Colors Signal State
 
@@ -203,15 +209,15 @@ if the absolute sizes differ.
 ## Voice and Tone
 
 The Asgard EHS voice is **direct, technical, and understated**. The project
-is built by an EHS professional who learned to code to solve real problems,
+is built by a plant-floor engineer who learned to code to solve real problems,
 and the documentation sounds like it. Marketing polish that obscures
 technical content is worse than plain text that delivers it.
 
 ### Principles
 
-1. **Say what it does, not why you should care.** "Muninn is a flat-file
-   knowledge base with text search and wikilinks" is better than "Muninn
-   transforms how you capture and connect your ideas."
+1. **Say what it does, not why you should care.** "A flat-file knowledge
+   base with text search and wikilinks" is better than "transforms how you
+   capture and connect your ideas."
 2. **Prefer concrete over abstract.** Reference real file paths, real
    commands, real regulatory standards (OSHA 300, EPA Tier II, ISO 45001)
    instead of generic language.
@@ -230,33 +236,33 @@ technical content is worse than plain text that delivers it.
 
 **Do:**
 
-> Odin is a desktop EHS/compliance application targeting small manufacturing
+> The application is a desktop EHS/compliance tool for small manufacturing
 > facilities that carry the same regulatory burden as large enterprises but
 > lack the IT budget for enterprise ERP modules.
 
 **Don't:**
 
-> Odin revolutionizes compliance management by seamlessly empowering
-> manufacturers to effortlessly handle their regulatory needs.
+> The application revolutionizes compliance management by seamlessly
+> empowering manufacturers to effortlessly handle their regulatory needs.
 
 **Do:**
 
-> If Heimdall is not available, Odin falls back to its own settings table.
-> The application works the same.
+> If the shared configuration file is missing, the application falls back to
+> its own settings table. It works the same.
 
 **Don't:**
 
-> Heimdall integration unlocks a powerful new dimension of seamless
-> cross-tool configuration.
+> Shared configuration unlocks a powerful new dimension of seamless
+> cross-tool integration.
 
 **Do:**
 
-> Heimdall and Ratatoskr are available as Go modules. Odin is in active
-> development.
+> The library is available as a Go module. The desktop application is in
+> active development.
 
 **Don't:**
 
-> We're excited to announce that Ratatoskr has officially launched!
+> We're excited to announce that our library has officially launched!
 
 ### Tone by Context
 

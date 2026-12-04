@@ -2,11 +2,12 @@ title: Asgard EHS
 email: asgardehs@proton.me
 description: >-
   Open-source compliance tools for EHS professionals.
-  Local-first, single-binary Go applications that work
+  Local-first, single-binary Go and Rust applications that work
   standalone or as an integrated ecosystem.
 baseurl: ""
 url: "https://asgardehs.github.io"
 github_username: asgardehs
+logo: /assets/img/asgard-icon-512.png
 repository: asgardehs/asgardehs.github.io
 
 plugins:
@@ -25,3 +26,4 @@ exclude:
   - vendor/
   - .mise.toml
   - README.md
+  - new_logos/

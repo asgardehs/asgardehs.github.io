@@ -288,6 +288,19 @@ main > table {
   border-radius: var(--radius-sm);
 }
 .brand:hover { text-decoration: none; }
+
+/* Theme-matched logo: dark text on Dagr, off-white text on Nótt. */
+img.logo-dark { display: none; }
+:root[data-theme="dark"] img.logo-light { display: none; }
+:root[data-theme="dark"] img.logo-dark { display: block; }
+
+.pyroxene-logo { margin: 0 0 var(--space-4); }
+.pyroxene-logo img { height: 3.5rem; width: auto; }
+
+.tools-single {
+  grid-template-columns: minmax(0, 40rem);
+  margin-bottom: var(--space-5);
+}
 @media (max-width: 540px) {
   .brand img { height: 1.85rem; }
 }

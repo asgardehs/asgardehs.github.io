@@ -1,47 +1,52 @@
 ---
 layout: docs
 title: Documentation
-description: Technical reference for the Asgard EHS suite and companion projects.
+description: Reference material for the Asgard EHS project.
 permalink: /docs/
 ---
 
+The Asgard tools are being rewritten based on feedback from test groups, and
+their documentation will return here as each one ships. In the meantime, the
+EHS Ontology, the design system, and the Pyroxene companion project are
+documented below.
+
 <div class="docs-hub">
-  <a class="docs-hub-card" href="{{ '/docs/odin/' | relative_url }}">
+  <a class="docs-hub-card" href="{{ '/ehs-ontology/' | relative_url }}">
     <div class="docs-hub-head">
-      <h3>Odin</h3>
-      <span class="status status-dev">In development</span>
-    </div>
-    <p>Desktop compliance management. Incidents, chemicals, training, and a schema builder for custom data.</p>
-    <span class="docs-hub-cta">Read docs &rarr;</span>
-  </a>
-  <a class="docs-hub-card" href="{{ '/docs/heimdall/' | relative_url }}">
-    <div class="docs-hub-head">
-      <h3>Heimdall</h3>
+      <h3>EHS Ontology</h3>
       <span class="status status-active">Active</span>
     </div>
-    <p>Shared configuration library. Schema-validated settings, change notifications, and a CLI for managing keys.</p>
-    <span class="docs-hub-cta">Read docs &rarr;</span>
+    <p>OWL/Turtle model of multi-agency EHS compliance routing across OSHA, EPA, DOT, NRC, MSHA, NFPA, and ANSI.</p>
+    <span class="docs-hub-cta">Read more &rarr;</span>
   </a>
-  <a class="docs-hub-card" href="{{ '/docs/ratatoskr/' | relative_url }}">
+  <a class="docs-hub-card" href="{{ '/docs/theme/' | relative_url }}">
     <div class="docs-hub-head">
-      <h3>Ratatoskr</h3>
+      <h3>Nótt &amp; Dagr theme</h3>
       <span class="status status-active">Active</span>
     </div>
-    <p>Embedded Python distribution for Go applications. Ships the interpreter inside the binary and invokes it via subprocess.</p>
+    <p>Paired dark and light color themes with a shared role architecture, used across the Asgard EHS project.</p>
+    <span class="docs-hub-cta">Read docs &rarr;</span>
+  </a>
+  <a class="docs-hub-card" href="{{ '/docs/brand/' | relative_url }}">
+    <div class="docs-hub-head">
+      <h3>Brand guidelines</h3>
+      <span class="status status-active">Active</span>
+    </div>
+    <p>Naming, logo, color, voice, and licensing rules for anything that represents Asgard EHS.</p>
     <span class="docs-hub-cta">Read docs &rarr;</span>
   </a>
 </div>
 
 <h2 class="docs-hub-heading">Companion projects</h2>
-<p class="docs-hub-lede">Tools that share the Asgard branding and Norse naming, but stand on their own outside the EHS suite.</p>
+<p class="docs-hub-lede">Tools built by the same developer and sharing the Asgard palettes, but useful well beyond EHS.</p>
 
 <div class="docs-hub">
-  <a class="docs-hub-card" href="{{ '/docs/muninn/' | relative_url }}">
+  <a class="docs-hub-card" href="{{ '/docs/pyroxene/' | relative_url }}">
     <div class="docs-hub-head">
-      <h3>Muninn</h3>
-      <span class="status status-active">Active</span>
+      <h3>Pyroxene</h3>
+      <span class="status status-dev">In development</span>
     </div>
-    <p>Hierarchical notes for VS Code and VSCodium. Dot-path filenames, fuzzy lookup, schema-driven creation, wikilinks via LSP.</p>
-    <span class="docs-hub-cta">Read docs &rarr;</span>
+    <p>A notes app that keeps your notes next to your work: tracked with Git, and typeset into finished documents with Typst.</p>
+    <span class="docs-hub-cta">Read overview &rarr;</span>
   </a>
 </div>

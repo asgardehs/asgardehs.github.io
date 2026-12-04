@@ -1,58 +1,51 @@
 ---
 layout: page
 title: About the developer
-description: The person behind Asgard — an EHS professional who learned to code to fix his own tools.
 permalink: /developer/
+description: "The person behind Asgard — a plant-floor engineer who learned to code to fix his own tools."
 ---
 
-Asgard is built by Adam Bick — a Certified EHS Manager and ISO Lead Auditor with over 15 years in automotive manufacturing, who taught himself to code to solve the problems he kept running into on the job.
+I'm Adam Bick. I've spent more than twenty years in manufacturing plants: first as an apprentice maintenance technician, then as a coatings engineer, an environmental engineer, and now a reliability engineer. Asgard is the software I kept wishing someone would build for that work. Eventually I stopped waiting and built it myself.
 
-### Background
+## Background
 
-The tools in this ecosystem didn't start as a software project. They started as frustration. Years of managing environmental compliance programs, coordinating ISO 14001/45001 audits, writing hazardous waste manifests, and tracking corrective actions across facilities made one thing clear: the tooling available to EHS professionals is either overpriced SaaS that locks in your data, or spreadsheets held together with good intentions.
+I started with a wrench, not a keyboard. A maintenance apprenticeship taught me how equipment actually fails, and a controls background taught me how it's supposed to run. From there I moved into industrial coatings: launching e-coat lines for GM programs at Metalsa, then leading process improvements across three facilities at Nailor Industries. At Gestamp I ran environmental compliance alongside paint operations, and that's where the paperwork side of EHS became my daily reality.
 
-So he learned to build his own.
+Today I'm a Reliability and Continuous Improvement Engineer at Schneider Electric in Lexington, Kentucky, focused on paint line and wastewater treatment operations.
 
-### Professional Experience
+That path shapes the software. Every tool in Asgard is built by someone who has filled out the manifest, sat through the audit, and chased the corrective action to closure.
 
-Adam's career spans the full scope of EHS and industrial coatings — from launching Ecoat lines for GM programs at Metalsa, to leading process improvements across three facilities at Nailor Industries, to his current role managing environmental compliance and paint operations at Gestamp. Highlights include:
+### Why Asgard exists
+
+Years of running compliance programs, coordinating ISO 14001 and 45001 audits, writing hazardous waste manifests, and tracking corrective actions across facilities left me with one conclusion: EHS professionals are stuck choosing between expensive SaaS platforms that lock in their data and spreadsheets held together with good intentions.
+
+Asgard is a third option. The tools run locally, ship as a single binary, and keep your data on your own machine. They work on their own or together, and they're open source under GPL-3.0, so nobody, me included, can take them away from you.
+
+### Credentials
 
 - **Certified EHS Manager** (ISO 45001 / ISO 14001) and **ISO Lead Auditor**
-- Developed an integrated ISO 14001/45001 management system, consolidating two legacy systems into a unified framework
-- Successfully defended a regulatory classification against an external ISO auditor on RCRA waste characterization
-- Achieved 50% reduction in recordable safety incidents through systematic hazard identification
-- Published in *Products Finishing* magazine on industrial pretreatment processes
-- OSHA 30-Hour certified, Michigan EGLE Storm Water Operator
+- OSHA 30-Hour certified; Michigan EGLE Storm Water Operator
+- Built an integrated ISO 14001/45001 management system, merging two legacy systems into one framework
+- Cut recordable safety incidents by 50% through systematic hazard identification
+- Defended a RCRA waste characterization when an external ISO auditor challenged it
+- Published in *Products Finishing* on industrial pretreatment processes
 
-### Technical Stack
+### How I build
 
-Adam works primarily in **Go** and **Python**, with additional experience in **Node.js** and **Julia**. The Asgard ecosystem is built in Go for its single-binary deployments, strong concurrency model, and zero-dependency distribution — things that matter when your users are EHS professionals, not developers.
+Go is my primary language, with Python, TypeScript, Rust, and Julia when the job calls for them. Asgard's tools are written in Go and Rust because a single binary with nothing else to install is the right shape for software whose users are compliance professionals, not developers. Data lives in plain files or SQLite for the same reason: nothing else to install, no server to run.
+
+Alongside the software I maintain the [EHS Ontology](/ehs-ontology/), a formal model of the EHS compliance domain, and I've written a paper framing compliance as a formal optimization problem. The goal is tools that understand how regulations, permits, and obligations connect to each other, not just forms that store them.
 
 ### On AI
 
-Adam believes AI is most powerful as a partnership — a symbiotic relationship where AI handles what it does faster than humans, and humans provide the judgment, context, and domain expertise that AI lacks. Asgard is built with this philosophy: AI assistance where it earns its place, human judgment where the stakes demand it.
+I treat AI as a partnership. It handles the work it does faster than people, and people keep the judgment, the context, and the accountability. Asgard follows the same rule: AI assistance where it earns its place, human judgment where the stakes demand it.
 
 The right way to use AI isn't to hand over the wheel. It's to have a capable co-pilot.
 
-### Get in Touch
+### Get in touch
 
 - GitHub: [asgardehs](https://github.com/asgardehs)
 - Email: [asgardehs@proton.me](mailto:asgardehs@proton.me)
-
-### Verifying Commits
-
-All commits across the Asgard EHS repositories are signed. The signing key
-fingerprint is:
-
-```
-B38E E5D8 26C3 2451 79EC  1191 A91B 7835 538F 03C3
-```
-
-Import the public key from a keyserver to verify locally:
-
-```bash
-gpg --recv-keys A91B7835538F03C3
-```
 
 The full disclosure process and expected response times are documented in
 the [security policy](/security/).
