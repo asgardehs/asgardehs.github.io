@@ -48,18 +48,20 @@ description: Open-source, local-first EHS compliance tools. Single-binary Go and
     <header class="section-header">
       <span class="section-eyebrow">What's next</span>
       <h2>Rebuilt from what users told us.</h2>
-      <p class="section-lede">The first round of Asgard tools went out to test groups, and their feedback changed what the tools need to be. Those tools have been retired from this site while they're rewritten. First up is a companion project.</p>
+      <p class="section-lede">The first round of Asgard tools went out to test groups, and their feedback changed what the tools need to be. Those tools have been retired from this site while they're rewritten. First out is a companion project, Pyroxene, and version 1.0 is ready to download.</p>
     </header>
     <div class="tools tools-single">
       <article class="tool">
         <div class="tool-head">
           <h3><a href="{{ '/docs/pyroxene/' | relative_url }}">Pyroxene</a></h3>
-          <span class="status status-dev">Coming soon</span>
+          <span class="status status-active">Active</span>
         </div>
         <p>A notes app that keeps your notes next to your work: in the same folder as your data and scripts, tracked with Git, and ready to become a finished document typeset by Typst.</p>
-        <div class="tool-tech">Rust &middot; Native window, no browser engine &middot; Git &middot; Typst</div>
+        <div class="tool-tech">Windows and Linux &middot; Rust &middot; Native window, no browser engine &middot; Git &middot; Typst</div>
         <div class="tool-links">
           <a href="{{ '/docs/pyroxene/' | relative_url }}">Overview</a>
+          <a href="https://github.com/asgardehs/pyroxene/releases" rel="noopener">Download</a>
+          <a href="https://github.com/asgardehs/pyroxene" rel="noopener">Source</a>
         </div>
       </article>
     </div>

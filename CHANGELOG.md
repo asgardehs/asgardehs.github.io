@@ -9,6 +9,24 @@ Notable changes to the Asgard EHS project and documentation site. Format
 loosely follows [Keep a Changelog](https://keepachangelog.com/); dates are
 ISO-8601.
 
+## 2026-12-25 — Pyroxene 1.0.0 released
+
+[Pyroxene](/docs/pyroxene/) 1.0.0, the first public version, is out for
+Windows and Linux. Downloads are on its
+[releases page](https://github.com/asgardehs/pyroxene/releases), and the
+source is in the asgardehs GitHub organization under GPL-3.0. The overview
+page now describes what's in 1.0, how to install it, and what's planned next,
+with a new screenshot.
+
+## 2026-12-25 — Dellingr, a dawn theme
+
+Added Dellingr, a third color theme that sits between Nótt (dark) and Dagr
+(light). The [theme specification](/docs/theme/) covers its editor, terminal,
+and interface colors, compares the contrast of all three themes, and opens
+each palette with a new hero card. The button in the site header now steps
+through Nótt, Dellingr, and Dagr. The site still opens in the light or dark
+theme your system asks for until you pick one.
+
 ## 2026-12-04 — Pyroxene announced; new logo
 
 Announced [Pyroxene](/docs/pyroxene/), a notes app that keeps notes next
