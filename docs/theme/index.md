@@ -1,37 +1,53 @@
 ---
 layout: docs
-title: Nótt & Dagr — Asgard EHS theme specification
+title: Nótt, Dellingr & Dagr — Asgard EHS theme specification
 description: Official syntax highlighting and design specification for the Asgard EHS theme ecosystem.
 permalink: /docs/theme/
+image: /assets/img/theme/hero-dellingr.png
 ---
 
 _See [Attribution](#attribution) for credits._
 
 ## Overview
 
-Nótt and Dagr are paired dark/light color themes designed for code editors,
-terminal emulators, and Asgard EHS applications, with matching tokens for
-command-line output. They share a common role architecture
-so that switching modes preserves semantic meaning — a keyword is the same
-_kind_ of thing in both themes, even when the specific color shifts for the
-surface.
+Nótt, Dellingr, and Dagr are dark, dawn, and light color themes designed for
+code editors, terminal emulators, and Asgard EHS applications, with matching
+tokens for command-line output. They share a common role architecture
+so that switching themes preserves semantic meaning — a keyword is the same
+_kind_ of thing in all three, even when the specific color shifts for the
+surface. The button in this site's header switches between them.
 
 **Variants:**
 
 - **Nótt** — Dark theme. Named for the Norse personification of Night.
+- **Dellingr** — Dawn theme, between the other two. Named for the Norse figure
+  associated with dawn: in the common reading of the Prose Edda, third husband
+  of Nótt and father of Dagr. (Manuscripts vary on whether Nótt or Jörð is
+  Dagr's mother.)
 - **Dagr** — Light theme. Named for the Norse personification of Day, son of
   Nótt.
 
 **Design intent.** Nótt draws on aurora-over-night-sky: a cool petrol-slate
 ground with desaturated accent hues sitting where vibrant gems would sit in a
 gothic theme. Dagr inverts this as morning-light-on-parchment: a warm cream
-ground with deepened, earthier counterparts of the same accent roles. The two
-themes are meant to be read as a pair — Night and Day from the same myth, same
-architecture, same semantic mapping.
+ground with deepened, earthier counterparts of the same accent roles. Dellingr
+is the first light between them: a heather-slate ground, warm parchment text
+carried over from Dagr, and Nótt's accents lifted to match the brighter
+surface. Its current line and selection are _darker_ than the ground, as if
+night were still showing through. The three are meant to be read as a family —
+Night, Dawn, and Day from the same myth, same architecture, same semantic
+mapping.
+
+**Why Dellingr leans dark.** At the lightness midpoint (L\* ≈ 50) no saturated
+accent can reach 4.5:1 in either direction. Above about L\* 30, accents that
+pass AA are so pale that they become hard to tell apart, so the ground stops
+at 29.
 
 ## Color palette
 
 ### Nótt (dark)
+
+![Nótt, aurora over a night sky: a Rust code sample on a dark petrol-slate ground, above the seven accent colors.]({{ '/assets/img/theme/hero-nott.png' | relative_url }})
 
 | Token            | Hex       | RGB           | HSL            | Usage                        |
 | ---------------- | --------- | ------------- | -------------- | ---------------------------- |
@@ -48,7 +64,28 @@ architecture, same semantic mapping.
 | **Purple**       | `#A692D6` | 166, 146, 214 | 258°, 47%, 71% | Instance reserved words      |
 | **Pink**         | `#DE80A4` | 222, 128, 164 | 337°, 59%, 69% | Keywords, storage types      |
 
+### Dellingr (dawn)
+
+![Dellingr, first light on heather: a Rust code sample on a heather-slate ground at sunrise, above the seven accent colors.]({{ '/assets/img/theme/hero-dellingr.png' | relative_url }})
+
+| Token            | Hex       | RGB           | HSL            | Usage                        |
+| ---------------- | --------- | ------------- | -------------- | ---------------------------- |
+| **Background**   | `#4A4151` | 74, 65, 81    | 274°, 11%, 29% | Main editor background       |
+| **Current line** | `#3D3547` | 61, 53, 71    | 267°, 15%, 24% | Active line highlight        |
+| **Selection**    | `#232742` | 35, 39, 66    | 232°, 31%, 20% | Text selection               |
+| **Foreground**   | `#F2EDE2` | 242, 237, 226 | 41°, 38%, 92%  | Default text                 |
+| **Comment**      | `#ACA4B6` | 172, 164, 182 | 267°, 11%, 68% | Comments, disabled code      |
+| **Red**          | `#FF958E` | 255, 149, 142 | 4°, 100%, 78%  | Errors, warnings, deletions  |
+| **Orange**       | `#F5B062` | 245, 176, 98  | 32°, 88%, 67%  | Numbers, constants, booleans |
+| **Yellow**       | `#F6E886` | 246, 232, 134 | 52°, 86%, 75%  | Strings, text content        |
+| **Green**        | `#B0E09E` | 176, 224, 158 | 104°, 52%, 75% | Functions, methods           |
+| **Cyan**         | `#98DBF8` | 152, 219, 248 | 198°, 87%, 78% | Classes, types, support      |
+| **Purple**       | `#BFABF6` | 191, 171, 246 | 256°, 81%, 82% | Instance reserved words      |
+| **Pink**         | `#FBADCD` | 251, 173, 205 | 335°, 91%, 83% | Keywords, storage types      |
+
 ### Dagr (light)
+
+![Dagr, morning light on parchment: a Rust code sample on a warm cream ground, above the seven accent colors.]({{ '/assets/img/theme/hero-dagr.png' | relative_url }})
 
 | Token            | Hex       | RGB           | HSL            | Usage                        |
 | ---------------- | --------- | ------------- | -------------- | ---------------------------- |
@@ -93,6 +130,27 @@ with editor syntax highlighting.
 | **AnsiBrightCyan**    | `#95CCE3` | 149, 204, 227 |
 | **AnsiBrightWhite**   | `#F5F3EC` | 245, 243, 236 |
 
+### Dellingr
+
+| ANSI token            | Hex       | RGB           |
+| --------------------- | --------- | ------------- |
+| **AnsiBlack**         | `#241F2D` | 36, 31, 45    |
+| **AnsiRed**           | `#FF958E` | 255, 149, 142 |
+| **AnsiGreen**         | `#B0E09E` | 176, 224, 158 |
+| **AnsiYellow**        | `#F6E886` | 246, 232, 134 |
+| **AnsiBlue**          | `#BFABF6` | 191, 171, 246 |
+| **AnsiMagenta**       | `#FBADCD` | 251, 173, 205 |
+| **AnsiCyan**          | `#98DBF8` | 152, 219, 248 |
+| **AnsiWhite**         | `#F2EDE2` | 242, 237, 226 |
+| **AnsiBrightBlack**   | `#ACA4B6` | 172, 164, 182 |
+| **AnsiBrightRed**     | `#FFAFA9` | 255, 175, 169 |
+| **AnsiBrightGreen**   | `#C6EDB6` | 198, 237, 182 |
+| **AnsiBrightYellow**  | `#FBF2B8` | 251, 242, 184 |
+| **AnsiBrightBlue**    | `#D3C6FC` | 211, 198, 252 |
+| **AnsiBrightMagenta** | `#FFC7DC` | 255, 199, 220 |
+| **AnsiBrightCyan**    | `#BAE8FD` | 186, 232, 253 |
+| **AnsiBrightWhite**   | `#FCFAF4` | 252, 250, 244 |
+
 ### Dagr
 
 | ANSI token            | Hex       | RGB           |
@@ -129,6 +187,16 @@ popovers.
 | **Background dark**               | `#13171F` | 19, 23, 31 | 220°, 24%, 10% |
 | **Background darker**             | `#0C0F16` | 12, 15, 22 | 222°, 29%, 7%  |
 
+### Dellingr
+
+| Context                           | Hex       | RGB        | HSL            |
+| --------------------------------- | --------- | ---------- | -------------- |
+| **Floating interactive elements** | `#3D3547` | 61, 53, 71 | 267°, 15%, 24% |
+| **Background lighter**            | `#5B5162` | 91, 81, 98 | 275°, 9%, 35%  |
+| **Background light**              | `#524959` | 82, 73, 89 | 274°, 10%, 32% |
+| **Background dark**               | `#312A3A` | 49, 42, 58 | 266°, 16%, 20% |
+| **Background darker**             | `#241F2D` | 36, 31, 45 | 261°, 18%, 15% |
+
 ### Dagr
 
 | Context                           | Hex       | RGB           | HSL           |
@@ -146,13 +214,24 @@ UI-specific colors for interactive elements, borders, and status indicators.
 chrome surfaces and carry stronger saturation than the editor accents would
 tolerate on a code background.
 
-| Token                 | Nótt      | Dagr      | Usage                                |
-| --------------------- | --------- | --------- | ------------------------------------ |
-| **Functional Red**    | `#C74A35` | `#A0351F` | Destructive actions, critical alerts |
-| **Functional Orange** | `#A88714` | `#8C6E0E` | Warnings, cautions                   |
-| **Functional Green**  | `#3E8855` | `#2A6E3F` | Success states, confirmations        |
-| **Functional Cyan**   | `#2E7AB5` | `#1A5B8F` | Information, links                   |
-| **Functional Purple** | `#6B52B8` | `#4F3B95` | Focus indicators                     |
+| Token                 | Nótt      | Dellingr  | Dagr      | Usage                                |
+| --------------------- | --------- | --------- | --------- | ------------------------------------ |
+| **Functional Red**    | `#C74A35` | `#E3725C` | `#A0351F` | Destructive actions, critical alerts |
+| **Functional Orange** | `#A88714` | `#BA9729` | `#8C6E0E` | Warnings, cautions                   |
+| **Functional Green**  | `#3E8855` | `#5BA970` | `#2A6E3F` | Success states, confirmations        |
+| **Functional Cyan**   | `#2E7AB5` | `#579AD3` | `#1A5B8F` | Information, links                   |
+| **Functional Purple** | `#6B52B8` | `#9585E4` | `#4F3B95` | Focus indicators                     |
+
+On Dellingr, a few extra rules apply:
+
+- Functional colors are for fills, borders, icons, and focus rings on
+  Background or darker surfaces, where they clear 3:1. Most fall below 3:1 on
+  Background light and lighter, and none clears 4.5:1 as body text on
+  Background.
+- Text on a functional fill uses Background darker (`#241F2D`), not Foreground.
+- Links in body text use the editor Cyan (`#98DBF8`).
+- On Background light and lighter, use Foreground for text. Several accents
+  drop below 4.5:1 there.
 
 ## Syntax highlighting rules
 
@@ -243,8 +322,8 @@ editors.
 
 ## Test snippet
 
-Rust reference implementation. A valid Nótt or Dagr port renders this with every
-token category correctly colored.
+Rust reference implementation. A valid port of any of the three themes renders
+this with every token category correctly colored.
 
 ```rust
 // Nótt & Dagr: compliance memory capture
@@ -298,15 +377,32 @@ Validation checklist when reviewing an implementation:
 ### Accessibility
 
 - Maintain WCAG 2.1 Level AA contrast (4.5:1 for body text) between foreground
-  and background on both themes.
-- Comment color sits at ~3.9:1 on Nótt and ~4.8:1 on Dagr. Comments are
-  intentionally de-emphasized; implementations targeting strict AA compliance
-  throughout may use the `AnsiBrightBlack` value (`#878EA1` on Nótt, `#5A594A`
-  on Dagr) as an alternate comment color.
+  and background on every theme.
+- Comment color sits at 3.9:1 on Nótt, 4.0:1 on Dellingr, and 4.9:1 on Dagr.
+  Comments are intentionally de-emphasized; implementations targeting strict AA
+  compliance throughout may use an alternate comment color: `#878EA1` on Nótt,
+  `#B8B0C1` on Dellingr, or `#5A594A` on Dagr.
 - Do not rely on color alone to convey state; pair with an icon, typographic
   weight, or text label.
 - Validate under common color-vision deficiencies (protanopia, deuteranopia,
   tritanopia).
+
+How the three themes measure up:
+
+| Check                              | Nótt    | Dellingr | Dagr    |
+| ---------------------------------- | ------- | -------- | ------- |
+| Foreground on background           | 12.9:1  | 8.3:1    | 13.9:1  |
+| Lowest accent on background        | 4.7:1   | 4.6:1    | 5.0:1   |
+| Lowest accent on current line      | 4.0:1   | 5.5:1    | 4.7:1   |
+| Lowest accent on selection         | 2.8:1   | 6.9:1    | 3.7:1   |
+| Comment on background              | 3.9:1   | 4.0:1    | 4.9:1   |
+| Closest accent pair, normal vision | ΔE 17.6 | ΔE 15.6  | ΔE 13.0 |
+| Closest pair, protanopia           | ΔE 6.1  | ΔE 7.1   | ΔE 0.7  |
+| Closest pair, deuteranopia         | ΔE 5.0  | ΔE 5.8   | ΔE 4.1  |
+| Closest pair, tritanopia           | ΔE 5.7  | ΔE 2.9   | ΔE 2.0  |
+
+ΔE is CIEDE2000; higher means easier to tell apart. Color-vision figures are
+simulated.
 
 ### Consistency
 
@@ -316,7 +412,7 @@ Validation checklist when reviewing an implementation:
 3. **Semantic consistency.** Same meaning = same color across languages. A
    keyword is Pink in Rust, Python, and TypeScript alike.
 4. **Cross-theme parity.** If `self` is Purple italic in Nótt, it is Purple
-   italic in Dagr. The role mapping is identical; only the surface-adapted
+   italic in Dellingr and Dagr. The role mapping is identical; only the surface-adapted
    values differ.
 
 ### UI component guidelines
@@ -338,8 +434,8 @@ Validation checklist when reviewing an implementation:
 
 - Prefer surface-based elevation (the Floating interactive elements layer) over
   drop-shadows.
-- When a shadow is unavoidable, use `rgba(0, 0, 0, 0.15)` on Nótt and
-  `rgba(12, 15, 22, 0.08)` on Dagr.
+- When a shadow is unavoidable, use `rgba(0, 0, 0, 0.15)` on Nótt,
+  `rgba(36, 31, 45, 0.15)` on Dellingr, and `rgba(12, 15, 22, 0.08)` on Dagr.
 - Shadow color should harmonize with the surface beneath; avoid shadows darker
   than the darkest background layer.
 
@@ -361,7 +457,7 @@ Zeno Rocha and Lucas de França, available at
 functional framework for describing syntax-highlighting themes; this document
 reuses that framework.
 
-All color values, theme names (Nótt, Dagr), design decisions, and accompanying
+All color values, theme names (Nótt, Dellingr, Dagr), design decisions, and accompanying
 assets in this specification are original to the Asgard EHS project and are not
 derived from Dracula's palette.
 

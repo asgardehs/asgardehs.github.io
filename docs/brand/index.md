@@ -7,8 +7,8 @@ permalink: /docs/brand/
 
 This document is the single reference for how Asgard EHS presents itself — to
 itself, to contributors, and to the world. It is a companion to the
-[Nótt & Dagr theme specification](/docs/theme/), which defines the technical
-design tokens. The theme spec answers "what is the hex value for Cyan?" This
+[Nótt, Dellingr & Dagr theme specification](/docs/theme/), which defines the
+technical design tokens. The theme spec answers "what is the hex value for Cyan?" This
 document answers "when should something be Cyan?"
 
 It is aimed at three audiences, in descending order of priority: the
@@ -66,13 +66,13 @@ function is the kind of fit every name should aim for.
 
 The Asgard EHS mark is a shield containing a white world tree, split into a
 blue sky and a green field, followed by the "ASGARD EHS" wordmark and the
-"Environment, Health, Safety" tagline. It comes in two text colors, one per
-theme:
+"Environment, Health, Safety" tagline. It comes in two text colors, one for
+light backgrounds and one for dark:
 
 | File | Text color | Use on |
 | ---- | ---------- | ------ |
 | `assets/img/asgard-logo-light.png` | Dark | Dagr (light) backgrounds |
-| `assets/img/asgard-logo-dark.png` | Off-white | Nótt (dark) backgrounds |
+| `assets/img/asgard-logo-dark.png` | Off-white | Nótt (dark) and Dellingr (dawn) backgrounds |
 | `assets/img/asgard-icon-512.png` | Shield only | Icons, avatars, social previews |
 
 The site header and the 404 page switch between the two wordmarks with the
@@ -99,6 +99,7 @@ the header uses 36px (2.25rem) on desktop and 30px (1.85rem) on mobile.
 The logo is designed to work on the Asgard backgrounds:
 
 - **Dagr (light):** `#F5F1E4` and the `bg-light` / `surface` variants.
+- **Dellingr (dawn):** `#4A4151` and the `bg-light` / `surface` variants.
 - **Nótt (dark):** `#1A1F2E` and the `bg-light` / `surface` variants.
 
 Avoid placing the logo on saturated colors, photographs, or patterned
@@ -117,7 +118,7 @@ solid background that matches the current theme.
 
 ## Color System
 
-Asgard EHS uses the [Nótt & Dagr](/docs/theme/) theme as both its technical
+Asgard EHS uses the [Nótt, Dellingr & Dagr](/docs/theme/) themes as both its technical
 design system and its brand color system. The full palette — including syntax
 colors, ANSI colors, UI surfaces, and functional colors — is documented in the
 theme spec.
@@ -131,6 +132,7 @@ Asgard EHS is a unified system, not a collection of independently branded
 tools. The entire ecosystem shares a single accent color: **Cyan**.
 
 - Nótt (dark): `#6EB8D6`
+- Dellingr (dawn): `#98DBF8`
 - Dagr (light): `#2B6A8A`
 
 Cyan is the color of section eyebrows, link hover states, active sidebar

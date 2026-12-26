@@ -26,4 +26,4 @@ exclude:
   - vendor/
   - .mise.toml
   - README.md
-  - new_logos/
+  - branding/

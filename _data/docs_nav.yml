@@ -1,10 +1,10 @@
 - title: Pyroxene
-  status: dev
+  status: active
   pages:
     - { title: Overview, url: /docs/pyroxene/ }
 
 - title: Design system
   status: active
   pages:
-    - { title: "Nótt & Dagr theme", url: /docs/theme/ }
-    - { title: Brand guidelines,    url: /docs/brand/ }
+    - { title: "Nótt, Dellingr & Dagr", url: /docs/theme/ }
+    - { title: Brand guidelines, url: /docs/brand/ }

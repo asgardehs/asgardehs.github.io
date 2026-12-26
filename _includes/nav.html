@@ -9,7 +9,7 @@
       <a href="{{ '/ehs-ontology/' | relative_url }}">EHS Ontology</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
       <a href="https://github.com/asgardehs" rel="noopener">GitHub</a>
-      <button class="theme-toggle" aria-label="Toggle theme" type="button">
+      <button class="theme-toggle" aria-label="Change color theme" type="button">
         <span class="theme-toggle-icon" aria-hidden="true"></span>
       </button>
     </nav>
@@ -19,11 +19,25 @@
   (function () {
     var btn = document.querySelector('.theme-toggle');
     if (!btn) return;
+    // Night, dawn, day, and around again.
+    var order = ['dark', 'dawn', 'light'];
+    var names = { dark: 'Nótt (dark)', dawn: 'Dellingr (dawn)', light: 'Dagr (light)' };
+    function current() {
+      var theme = document.documentElement.getAttribute('data-theme');
+      return names[theme] ? theme : 'light';
+    }
+    function next() { return order[(order.indexOf(current()) + 1) % order.length]; }
+    function label() {
+      var text = 'Theme: ' + names[current()] + '. Switch to ' + names[next()];
+      btn.setAttribute('aria-label', text);
+      btn.title = text;
+    }
     btn.addEventListener('click', function () {
-      var current = document.documentElement.getAttribute('data-theme');
-      var next = current === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) {}
+      var theme = next();
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('theme', theme); } catch (e) {}
+      label();
     });
+    label();
   })();
 </script>

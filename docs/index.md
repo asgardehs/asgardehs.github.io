@@ -21,10 +21,10 @@ documented below.
   </a>
   <a class="docs-hub-card" href="{{ '/docs/theme/' | relative_url }}">
     <div class="docs-hub-head">
-      <h3>Nótt &amp; Dagr theme</h3>
+      <h3>Nótt, Dellingr &amp; Dagr</h3>
       <span class="status status-active">Active</span>
     </div>
-    <p>Paired dark and light color themes with a shared role architecture, used across the Asgard EHS project.</p>
+    <p>Dark, dawn, and light color themes with a shared role architecture, used across the Asgard EHS project.</p>
     <span class="docs-hub-cta">Read docs &rarr;</span>
   </a>
   <a class="docs-hub-card" href="{{ '/docs/brand/' | relative_url }}">
@@ -44,7 +44,7 @@ documented below.
   <a class="docs-hub-card" href="{{ '/docs/pyroxene/' | relative_url }}">
     <div class="docs-hub-head">
       <h3>Pyroxene</h3>
-      <span class="status status-dev">In development</span>
+      <span class="status status-active">Active</span>
     </div>
     <p>A notes app that keeps your notes next to your work: tracked with Git, and typeset into finished documents with Typst.</p>
     <span class="docs-hub-cta">Read overview &rarr;</span>

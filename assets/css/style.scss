@@ -3,7 +3,8 @@
 
 /* =============================================================
    Asgard EHS — Foundation stylesheet
-   Dagr (light) is the default. Nótt (dark) via [data-theme="dark"].
+   Dagr (light) is the default. Nótt (dark) via [data-theme="dark"],
+   Dellingr (dawn) via [data-theme="dawn"].
    ============================================================= */
 
 /* --- Theme tokens: Dagr (light) ------------------------------ */
@@ -99,6 +100,42 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.28);
   --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* --- Theme tokens: Dellingr (dawn) --------------------------- */
+:root[data-theme="dawn"] {
+  --bg: #4A4151;
+  --bg-light: #524959;
+  --bg-dark: #312A3A;
+  --surface: #3D3547;
+  --border: #5B5162;
+  --border-strong: #241F2D;
+
+  --fg: #F2EDE2;
+  --fg-muted: #B8B0C1;
+
+  --link: #98DBF8;
+  --link-hover: #BAE8FD;
+
+  --accent-pink: #FBADCD;
+  --accent-green: #B0E09E;
+  --accent-orange: #F5B062;
+  --accent-red: #FF958E;
+  --accent-purple: #BFABF6;
+  --accent-cyan: #98DBF8;
+
+  --selection-bg: #232742;
+  --selection-fg: #F2EDE2;
+
+  --shadow-sm: 0 1px 2px rgba(36, 31, 45, 0.2);
+  --shadow-md: 0 4px 12px rgba(36, 31, 45, 0.28);
+  --shadow-lg: 0 12px 40px rgba(36, 31, 45, 0.4);
+}
+
+/* Muted text drops below 4.5:1 on Dellingr's lighter surfaces, so the spec
+   calls for Foreground there. */
+:root[data-theme="dawn"] :is(.site-footer, .tool, .cta-block, .docs-hub-card) {
+  --fg-muted: var(--fg);
 }
 
 /* --- Reset / base -------------------------------------------- */
@@ -289,10 +326,10 @@ main > table {
 }
 .brand:hover { text-decoration: none; }
 
-/* Theme-matched logo: dark text on Dagr, off-white text on Nótt. */
+/* Theme-matched logo: dark text on Dagr, off-white text on Nótt and Dellingr. */
 img.logo-dark { display: none; }
-:root[data-theme="dark"] img.logo-light { display: none; }
-:root[data-theme="dark"] img.logo-dark { display: block; }
+:root:is([data-theme="dark"], [data-theme="dawn"]) img.logo-light { display: none; }
+:root:is([data-theme="dark"], [data-theme="dawn"]) img.logo-dark { display: block; }
 
 .pyroxene-logo { margin: 0 0 var(--space-4); }
 .pyroxene-logo img { height: 3.5rem; width: auto; }
@@ -343,6 +380,10 @@ img.logo-dark { display: none; }
 }
 :root[data-theme="dark"] .theme-toggle-icon {
   box-shadow: inset -0.1rem -0.1rem 0 0 var(--surface);
+}
+/* Dawn: a half sun on the horizon. */
+:root[data-theme="dawn"] .theme-toggle-icon {
+  box-shadow: inset 0 -0.45rem 0 0 var(--surface);
 }
 
 @media (max-width: 540px) {
@@ -1011,7 +1052,7 @@ body.page-page main {
 }
 
 /* =============================================================
-   Syntax highlighting — Nótt & Dagr (editor palette, not functional)
+   Syntax highlighting — Nótt, Dellingr & Dagr (editor palette, not functional)
    ============================================================= */
 
 :root {
@@ -1033,6 +1074,16 @@ body.page-page main {
   --syn-cyan:    #6EB8D6;
   --syn-purple:  #A692D6;
   --syn-pink:    #DE80A4;
+}
+:root[data-theme="dawn"] {
+  --syn-comment: #ACA4B6;
+  --syn-red:     #FF958E;
+  --syn-orange:  #F5B062;
+  --syn-yellow:  #F6E886;
+  --syn-green:   #B0E09E;
+  --syn-cyan:    #98DBF8;
+  --syn-purple:  #BFABF6;
+  --syn-pink:    #FBADCD;
 }
 
 .highlighter-rouge { margin: var(--space-4) 0; }
