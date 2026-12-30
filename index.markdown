@@ -48,9 +48,9 @@ description: Open-source, local-first EHS compliance tools. Single-binary Go and
     <header class="section-header">
       <span class="section-eyebrow">What's next</span>
       <h2>Rebuilt from what users told us.</h2>
-      <p class="section-lede">The first round of Asgard tools went out to test groups, and their feedback changed what the tools need to be. Those tools have been retired from this site while they're rewritten. First out is a companion project, Pyroxene, and version 1.0 is ready to download.</p>
+      <p class="section-lede">The first round of Asgard tools went out to test groups, and their feedback changed what the tools need to be. Those tools have been retired from this site while they're rewritten. First out is a companion project, Pyroxene, and version 1.0 is ready to download. A second one, Pyroxene Frames, is in development.</p>
     </header>
-    <div class="tools tools-single">
+    <div class="tools tools-spaced">
       <article class="tool">
         <div class="tool-head">
           <h3><a href="{{ '/docs/pyroxene/' | relative_url }}">Pyroxene</a></h3>
@@ -62,6 +62,18 @@ description: Open-source, local-first EHS compliance tools. Single-binary Go and
           <a href="{{ '/docs/pyroxene/' | relative_url }}">Overview</a>
           <a href="https://github.com/asgardehs/pyroxene/releases" rel="noopener">Download</a>
           <a href="https://github.com/asgardehs/pyroxene" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="tool">
+        <div class="tool-head">
+          <h3><a href="{{ '/docs/pyroxene-frames/' | relative_url }}">Pyroxene Frames</a></h3>
+          <span class="status status-dev">In development</span>
+        </div>
+        <p>A documentation tool for manuals written in DITA, DocBook, MkDocs, or plain Markdown. It opens the project you already have and changes only the text you edit. There's nothing to import, and nothing to export if you stop using it.</p>
+        <div class="tool-tech">Rust &middot; Command line and a first window &middot; DITA &middot; DocBook &middot; MkDocs &middot; Markdown</div>
+        <div class="tool-links">
+          <a href="{{ '/docs/pyroxene-frames/' | relative_url }}">Overview</a>
+          <a href="https://github.com/asgardehs/pyroxene-frames" rel="noopener">Source</a>
         </div>
       </article>
     </div>

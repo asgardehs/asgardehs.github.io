@@ -3,6 +3,11 @@
   pages:
     - { title: Overview, url: /docs/pyroxene/ }
 
+- title: Pyroxene Frames
+  status: dev
+  pages:
+    - { title: Overview, url: /docs/pyroxene-frames/ }
+
 - title: Design system
   status: active
   pages:

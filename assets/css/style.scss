@@ -334,10 +334,7 @@ img.logo-dark { display: none; }
 .pyroxene-logo { margin: 0 0 var(--space-4); }
 .pyroxene-logo img { height: 3.5rem; width: auto; }
 
-.tools-single {
-  grid-template-columns: minmax(0, 40rem);
-  margin-bottom: var(--space-5);
-}
+.tools-spaced { margin-bottom: var(--space-5); }
 @media (max-width: 540px) {
   .brand img { height: 1.85rem; }
 }
