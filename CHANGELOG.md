@@ -9,6 +9,15 @@ Notable changes to the Asgard EHS project and documentation site. Format
 loosely follows [Keep a Changelog](https://keepachangelog.com/); dates are
 ISO-8601.
 
+## 2026-12-29 — Pyroxene Frames announced
+
+Announced [Pyroxene Frames](/docs/pyroxene-frames/), a documentation tool for
+manuals written in DITA, DocBook, MkDocs, or plain Markdown. It's a companion
+to Pyroxene that works directly on a project's existing files. It is in
+development and has no packaged release yet; the source is in the asgardehs
+GitHub organization under GPL-3.0. The home page and documentation hub now
+feature it, and an overview page covers what works today and what doesn't.
+
 ## 2026-12-25 — Pyroxene 1.0.0 released
 
 [Pyroxene](/docs/pyroxene/) 1.0.0, the first public version, is out for

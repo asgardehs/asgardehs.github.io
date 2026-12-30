@@ -7,8 +7,8 @@ permalink: /docs/
 
 The Asgard tools are being rewritten based on feedback from test groups, and
 their documentation will return here as each one ships. In the meantime, the
-EHS Ontology, the design system, and the Pyroxene companion project are
-documented below.
+EHS Ontology, the design system, and the Pyroxene and Pyroxene Frames
+companion projects are documented below.
 
 <div class="docs-hub">
   <a class="docs-hub-card" href="{{ '/ehs-ontology/' | relative_url }}">
@@ -47,6 +47,14 @@ documented below.
       <span class="status status-active">Active</span>
     </div>
     <p>A notes app that keeps your notes next to your work: tracked with Git, and typeset into finished documents with Typst.</p>
+    <span class="docs-hub-cta">Read overview &rarr;</span>
+  </a>
+  <a class="docs-hub-card" href="{{ '/docs/pyroxene-frames/' | relative_url }}">
+    <div class="docs-hub-head">
+      <h3>Pyroxene Frames</h3>
+      <span class="status status-dev">In development</span>
+    </div>
+    <p>A documentation tool for manuals written in DITA, DocBook, MkDocs, or plain Markdown. It opens the project you already have and changes only the text you edit. There's nothing to import, and nothing to export if you stop using it.</p>
     <span class="docs-hub-cta">Read overview &rarr;</span>
   </a>
 </div>
